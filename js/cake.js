@@ -1,0 +1,1 @@
+(function(root){function candleMarkup(count=20){return Array.from({length:count},()=>'<span class="candle"></span>').join('')}if(typeof module!=='undefined')module.exports=candleMarkup;root.candleMarkup=candleMarkup})(typeof window!=='undefined'?window:globalThis);
